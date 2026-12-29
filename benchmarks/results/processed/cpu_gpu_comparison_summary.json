@@ -1,0 +1,110 @@
+{
+    "project": "Circuit-Aware Adaptive GPU Quantum Simulator",
+    "experiment": "CPU vs GPU performance analysis",
+    "generated_utc": "2026-12-24T10:35:12.456194+00:00",
+    "gpu_backend": "CUDA-Q NVIDIA",
+    "cpu_backend": "CUDA-Q qpp-cpu",
+    "circuit": "GHZ",
+    "repetitions_per_backend": 3,
+    "timing_boundary": "Includes state retrieval and NumPy conversion.",
+    "precision_note": "GPU benchmark used FP32; CPU benchmark used backend default. This is not a precision-matched comparison.",
+    "common_qubit_counts": [
+        10,
+        14,
+        18,
+        20,
+        22,
+        24
+    ],
+    "maximum_measured_gpu_speedup": {
+        "qubits": 24,
+        "speedup": 140.4008160928731
+    },
+    "measurements": [
+        {
+            "qubits": 10,
+            "dimension": 1024,
+            "gpu_runtime_ms": 1.834162999784894,
+            "cpu_runtime_ms": 1.0800420000123268,
+            "gpu_speedup": 0.5888473380713662,
+            "gpu_runtime_reduction_percent": -69.8233031459851,
+            "gpu_statevector_mib": 0.0078125,
+            "cpu_statevector_mib": 0.015625,
+            "gpu_bytes_per_amplitude": 8.0,
+            "cpu_bytes_per_amplitude": 16.0,
+            "gpu_precision": "fp32",
+            "cpu_precision": "backend_default"
+        },
+        {
+            "qubits": 14,
+            "dimension": 16384,
+            "gpu_runtime_ms": 2.0854559998042532,
+            "cpu_runtime_ms": 136.61068500005058,
+            "gpu_speedup": 65.50638565995794,
+            "gpu_runtime_reduction_percent": 98.47343126944756,
+            "gpu_statevector_mib": 0.125,
+            "cpu_statevector_mib": 0.25,
+            "gpu_bytes_per_amplitude": 8.0,
+            "cpu_bytes_per_amplitude": 16.0,
+            "gpu_precision": "fp32",
+            "cpu_precision": "backend_default"
+        },
+        {
+            "qubits": 18,
+            "dimension": 262144,
+            "gpu_runtime_ms": 2.5489399999969464,
+            "cpu_runtime_ms": 114.82363100003568,
+            "gpu_speedup": 45.0476005712858,
+            "gpu_runtime_reduction_percent": 97.78012593941037,
+            "gpu_statevector_mib": 2.0,
+            "cpu_statevector_mib": 4.0,
+            "gpu_bytes_per_amplitude": 8.0,
+            "cpu_bytes_per_amplitude": 16.0,
+            "gpu_precision": "fp32",
+            "cpu_precision": "backend_default"
+        },
+        {
+            "qubits": 20,
+            "dimension": 1048576,
+            "gpu_runtime_ms": 4.080275999967853,
+            "cpu_runtime_ms": 289.8795800001608,
+            "gpu_speedup": 71.0441107421274,
+            "gpu_runtime_reduction_percent": 98.59242379198784,
+            "gpu_statevector_mib": 8.0,
+            "cpu_statevector_mib": 16.0,
+            "gpu_bytes_per_amplitude": 8.0,
+            "cpu_bytes_per_amplitude": 16.0,
+            "gpu_precision": "fp32",
+            "cpu_precision": "backend_default"
+        },
+        {
+            "qubits": 22,
+            "dimension": 4194304,
+            "gpu_runtime_ms": 13.742237999849749,
+            "cpu_runtime_ms": 1507.6980180001556,
+            "gpu_speedup": 109.71269876250433,
+            "gpu_runtime_reduction_percent": 99.08852848277418,
+            "gpu_statevector_mib": 32.0,
+            "cpu_statevector_mib": 64.0,
+            "gpu_bytes_per_amplitude": 8.0,
+            "cpu_bytes_per_amplitude": 16.0,
+            "gpu_precision": "fp32",
+            "cpu_precision": "backend_default"
+        },
+        {
+            "qubits": 24,
+            "dimension": 16777216,
+            "gpu_runtime_ms": 47.54997700001695,
+            "cpu_runtime_ms": 6676.055575999726,
+            "gpu_speedup": 140.4008160928731,
+            "gpu_runtime_reduction_percent": 99.28775342777317,
+            "gpu_statevector_mib": 128.0,
+            "cpu_statevector_mib": 256.0,
+            "gpu_bytes_per_amplitude": 8.0,
+            "cpu_bytes_per_amplitude": 16.0,
+            "gpu_precision": "fp32",
+            "cpu_precision": "backend_default"
+        }
+    ],
+    "output_csv": "/mnt/c/Users/student/Desktop/circuit-aware-adaptive-gpu-quantum-simulator/benchmarks/results/processed/cpu_gpu_comparison.csv"
+}
