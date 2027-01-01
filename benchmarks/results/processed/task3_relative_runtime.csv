@@ -1,0 +1,17 @@
+workload,operation,backend,relative_to_nvidia
+ghz,observe,tensornet,0.22583393728692
+ghz,observe,tensornet-mps,0.06042387037183935
+ghz,sample,tensornet,0.13742607344091715
+ghz,sample,tensornet-mps,0.04501352698135161
+qft,observe,tensornet,0.04344125128855581
+qft,observe,tensornet-mps,0.009019937080369798
+qft,sample,tensornet,0.057394696753780006
+qft,sample,tensornet-mps,0.01057631392304848
+random,observe,tensornet,0.05363151310260883
+random,observe,tensornet-mps,0.014659265614328289
+random,sample,tensornet,0.10629599724584388
+random,sample,tensornet-mps,0.025573187666015355
+chemistry_proxy,observe,tensornet,0.06829267757717175
+chemistry_proxy,observe,tensornet-mps,0.013915922722310056
+chemistry_proxy,sample,tensornet,0.06286720862513522
+chemistry_proxy,sample,tensornet-mps,0.012750659151621484
